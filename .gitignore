@@ -1,0 +1,8 @@
+# У репозиторій потрапляють лише ноутбуки, requirements.txt і цей файл.
+# Усе інше ігнорується.
+*
+!.gitignore
+!requirements.txt
+!*.ipynb
+!.ipynb_checkpoints/
+.ipynb_checkpoints/*

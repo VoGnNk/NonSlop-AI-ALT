@@ -1,0 +1,16 @@
+# Залежності ноутбуків ALT (гомополімери). Python 3.11+.
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+pyfaidx>=0.8
+biopython>=1.83
+jupyterlab>=4.0
+ipykernel>=6.29
+nbformat>=5.10
+nbconvert>=7.16
+
+# pysam не збирається на Windows (немає готових збірок), тому ставиться лише на Linux/macOS (або в WSL).
+# Для варіантів A і B (ноутбуки 02-04) також потрібні системні програми: bwa і samtools
+# (Ubuntu/WSL: sudo apt install bwa samtools).
+pysam>=0.22; sys_platform != "win32"

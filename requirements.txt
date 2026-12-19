@@ -2,6 +2,7 @@
 pandas>=2.2
 numpy>=1.26
 matplotlib>=3.8
+scipy>=1.11
 seaborn>=0.13
 pyfaidx>=0.8
 biopython>=1.83
